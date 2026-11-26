@@ -41,6 +41,7 @@ class TodoManager:
             "description": description,
             "done": False,
             # 'urgent' não está presente - é aqui que os alunos devem adicionar
+            "urgent": False,
             "created": datetime.utcnow().isoformat() + "Z"
         }
         self.tasks.append(task)
