@@ -2,7 +2,7 @@
 import sys
 from todo import TodoManager
 
-WELCOME = "Simple TODO"  
+WELCOME = "Simple TODO1"  
 
 def print_usage():
     print("Usage: python3 main.py [list|add|done|remove] [args...]")
@@ -31,6 +31,7 @@ def main():
         # 3. Alterar o JSON para guardar um campo "urgent": true/false
         #
         # Atualmente o suporte a "urgent" NÃO está implementado.
+        manager.add_task()
         args = sys.argv[2:]
         if not args:
             print("Error: missing description")
